@@ -65,3 +65,5 @@ MyFirstGitProject/
 **v1.0**
 
 ---
+
+conflict
