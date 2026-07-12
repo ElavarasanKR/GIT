@@ -1,6 +1,6 @@
-# My First Git Project
+# This is my first Git practice project.
 
-This is my first Git practice project.
+
 
 ## Project Description
 
@@ -66,3 +66,4 @@ MyFirstGitProject/
 
 ---
 new -bug line
+=== something changed
