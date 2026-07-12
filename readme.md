@@ -1,6 +1,6 @@
-# This is change from feature branch 
+# This is my first Git practice project.
 
-This is my first Git practice project.
+
 
 ## Project Description
 
